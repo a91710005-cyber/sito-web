@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personale di [Nome Cognome] - AI Engineer & Creative Developer">
+    <title>[Nome Cognome] - AI Engineer & Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">MC</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tools">AI Tools</a></li>
+                <li><a href="#projects">Progetti</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="btn-nav">Contattami</a></li>
+            </ul>
+            <button class="mobile-menu" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tag">AI Engineer & Creative Developer</span>
+                <h1 class="hero-title">
+                    Ciao, sono <span class="gradient-text">Marco Colombo</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Trasformo idee in prodotti AI innovativi. Specializzo nella creazione di esperienze intelligenti che risolvono problemi reali.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Esplora i Progetti</a>
+                    <a href="#contact" class="btn btn-secondary">Scarica CV</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1"></div>
+                <div class="floating-card card-2"></div>
+                <div class="floating-card card-3"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- AI Tools Section -->
+    <section id="tools" class="tools-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Interattivo</span>
+                <h2>Prova i Miei <span class="gradient-text">AI Tools</span></h2>
+                <p>Strumenti intelligenti che ho sviluppato per semplificare workflow complessi</p>
+            </div>
+            <div class="tools-grid">
+                <article class="tool-card">
+                    <div class="tool-icon">🤖</div>
+                    <h3>AI Content Generator</h3>
+                    <p>Genera contenuti ottimizzati SEO usando GPT-4 e analisi semantica avanzata</p>
+                    <div class="tool-tags">
+                        <span>GPT-4</span>
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                    </div>
+                    <a href="#" class="tool-link">Try it Live →</a>
+                </article>
+                
+                <article class="tool-card">
+                    <div class="tool-icon">📊</div>
+                    <h3>Data Insight Dashboard</h3>
+                    <p>Visualizza e analizza dataset complessi con ML predictions in tempo reale</p>
+                    <div class="tool-tags">
+                        <span>TensorFlow</span>
+                        <span>React</span>
+                        <span>D3.js</span>
+                    </div>
+                    <a href="#" class="tool-link">Try it Live →</a>
+                </article>
+                
+                <article class="tool-card">
+                    <div class="tool-icon">🎨</div>
+                    <h3>Image Style Transfer</h3>
+                    <p>Applica stili artistici alle tue immagini usando neural style transfer</p>
+                    <div class="tool-tags">
+                        <span>PyTorch</span>
+                        <span>CNN</span>
+                        <span>WebGL</span>
+                    </div>
+                    <a href="#" class="tool-link">Try it Live →</a>
+                </article>
+                
+                <article class="tool-card">
+                    <div class="tool-icon">💬</div>
+                    <h3>Smart Chatbot Builder</h3>
+                    <p>Crea chatbot personalizzati con NLU avanzato e integrazione multicanale</p>
+                    <div class="tool-tags">
+                        <span>NLP</span>
+                        <span>Node.js</span>
+                        <span>WebSocket</span>
+                    </div>
+                    <a href="#" class="tool-link">Try it Live →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2>Progetti <span class="gradient-text">Selezionati</span></h2>
+                <p>Una selezione dei miei lavori più significativi</p>
+            </div>
+            
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Tutti</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="tools">Tools</button>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop" alt="AI Project">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Predictive Analytics Engine</h3>
+                        <p>Sistema di machine learning per previsioni di mercato con accuracy del 94%</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>scikit-learn</span>
+                            <span>Docker</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop" alt="Web Project">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-commerce Platform</h3>
+                        <p>Piattaforma full-stack con pagamenti integrati e dashboard analytics</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&h=600&fit=crop" alt="AI Project">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Computer Vision API</h3>
+                        <p>API RESTful per object detection e facial recognition real-time</p>
+                        <div class="project-tech">
+                            <span>TensorFlow</span>
+                            <span>FastAPI</span>
+                            <span>Redis</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="tools">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop" alt="Tools Project">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Dev Productivity Suite</h3>
+                        <p>CLI tools per automatizzare workflow di sviluppo e deployment</p>
+                        <div class="project-tech">
+                            <span>TypeScript</span>
+                            <span>Commander</span>
+                            <span>GitHub Actions</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&h=600&fit=crop" alt="Web Project">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>SaaS Analytics Dashboard</h3>
+                        <p>Dashboard real-time con KPI tracking e visualizzazioni interattive</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Chart.js</span>
+                            <span>WebSocket</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&h=600&fit=crop" alt="AI Project">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project</a>
+                            <a href="#" class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>NLP Sentiment Analyzer</h3>
+                        <p>Analisi del sentiment multilingue con BERT fine-tuning</p>
+                        <div class="project-tech">
+                            <span>Transformers</span>
+                            <span>Hugging Face</span>
+                            <span>Flask</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=600&fit=crop" alt="Profile">
+                        <div class="image-border"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">Chi Sono</span>
+                    <h2>Trasformo <span class="gradient-text">Dati</span> in <span class="gradient-text">Decisioni</span></h2>
+                    <p>
+                        Sono un AI Engineer con 5+ anni di esperienza nella creazione di soluzioni intelligenti che combinano machine learning, data science e design centrato sull'utente. La mia missione è rendere l'intelligenza artificiale accessibile e utile per risolvere problemi reali.
+                    </p>
+                    <p>
+                        Specializzato in NLP, Computer Vision e sistemi predittivi, ho lavorato con startup innovative e aziende Fortune 500 per sviluppare prodotti che hanno impattato milioni di utenti.
+                    </p>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4>AI & Machine Learning</h4>
+                            <div class="skill-tags">
+                                <span>TensorFlow</span>
+                                <span>PyTorch</span>
+                                <span>scikit-learn</span>
+                                <span>Transformers</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Development</h4>
+                            <div class="skill-tags">
+                                <span>Python</span>
+                                <span>JavaScript</span>
+                                <span>React</span>
+                                <span>Node.js</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Tools & Cloud</h4>
+                            <div class="skill-tags">
+                                <span>Docker</span>
+                                <span>AWS</span>
+                                <span>Git</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2>Lavoriamo <span class="gradient-text">Insieme</span></h2>
+                <p>Hai un progetto in mente? Parliamone!</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:hello@marcocolombo.dev">hello@marcocolombo.dev</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="#">linkedin.com/in/marcocolombo</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🐙</div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="#">github.com/marcocolombo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Messaggio</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Invia Messaggio
+                        <span class="btn-loader"></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Marco Colombo. Designed & Built with ❤️</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">TW</a>
+                    <a href="#" aria-label="LinkedIn">LI</a>
+                    <a href="#" aria-label="GitHub">GH</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
